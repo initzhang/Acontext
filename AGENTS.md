@@ -10,6 +10,7 @@ Acontext is Agent Skills as a Memory Layer for production AI Agents
 - Dashboard: `dashboard/`
 - Dashboard (OSS): `src/server/ui/`
 - OpenClaw Plugin: `src/packages/openclaw/` (npm: `@acontext/openclaw`)
+- OpenCode Plugin: `src/packages/opencode/` (npm: `@acontext/opencode`)
 - Sandbox Cloudflare: `src/packages/sandbox-cloudflare/` — a scaffolding/template package (npm: `@acontext/create-sandbox-cloudflare`). Its `prepublishOnly` script copies `src/server/sandbox/cloudflare/` into `template/` with variable substitution, so changes to the Cloudflare Worker source in `src/server/sandbox/cloudflare/` are automatically picked up on publish.
 - E2E Tests: `src/server/tests/e2e/` — integration tests that run the full stack (API + Core + deps) via `docker-compose.test.yml`. When modifying server-side behavior, check if e2e coverage should be added or updated.
 - Landing Page: `landingpage`
@@ -86,6 +87,7 @@ When releasing a new version, follow these steps in order:
 | OpenClaw Plugin    | `package-openclaw/vX.Y.Z`           | npm (`@acontext/openclaw`)                  | `src/packages/openclaw`           | `package-release-openclaw.yaml`           |
 | Sandbox Cloudflare | `package-sandbox-cloudflare/vX.Y.Z` | npm (`@acontext/create-sandbox-cloudflare`) | `src/packages/sandbox-cloudflare` | `package-release-sandbox-cloudflare.yaml` |
 | Claude Code Plugin | `package-claude-code/vX.Y.Z`        | Claude Plugin Marketplace                   | `src/packages/claude-code`        | `package-release-claude-code.yaml`        |
+| OpenCode Plugin    | `package-opencode/vX.Y.Z`           | npm (`@acontext/opencode`)                  | `src/packages/opencode`           | `package-release-opencode.yaml`           |
 | Helm Chart         | `chart/vX.Y.Z`                      | ghcr.io (OCI helm chart)                    | `charts/acontext`                 | `publish-chart.yaml`                      |
 
 <!-- Keep the Workflow column in sync with actual filenames under .github/workflows/ -->

@@ -1,0 +1,56 @@
+{
+	"name": "@acontext/opencode",
+	"version": "0.1.0",
+	"type": "module",
+	"main": "./index.ts",
+	"description": "Acontext skill memory plugin for OpenCode — auto-capture, auto-learn, native skill sync",
+	"license": "Apache-2.0",
+	"keywords": [
+		"opencode",
+		"plugin",
+		"memory",
+		"acontext",
+		"skill-memory",
+		"long-term-memory",
+		"ai-agent"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/memodb-io/Acontext"
+	},
+	"homepage": "https://github.com/memodb-io/Acontext",
+	"bugs": {
+		"url": "https://github.com/memodb-io/Acontext/issues"
+	},
+	"files": [
+		"index.ts",
+		"config.ts",
+		"bridge.ts",
+		"README.md"
+	],
+	"scripts": {
+		"test": "vitest run",
+		"test:watch": "vitest"
+	},
+	"dependencies": {
+		"@acontext/acontext": "^0.1.21"
+	},
+	"peerDependencies": {
+		"@opencode-ai/plugin": "*"
+	},
+	"peerDependenciesMeta": {
+		"@opencode-ai/plugin": {
+			"optional": true
+		}
+	},
+	"devDependencies": {
+		"@opencode-ai/plugin": "latest",
+		"@types/node": "^22.0.0",
+		"typescript": "^5.9.3",
+		"vitest": "^4.1.4",
+		"zod": "^3.24.0"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
