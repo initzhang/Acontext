@@ -6,6 +6,7 @@
   "pages": [
     "openclaw",
     "claude-code",
+    "opencode",
     "sdk",
     "framework"
   ]
